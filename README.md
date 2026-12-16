@@ -36,9 +36,9 @@ Experiência em produtos e sistemas dos setores **jurídico, varejo, educação,
 
 | Produto | O que é | Stack principal |
 |---|---|---|
-| **[Axios CRM](https://app.axioscrm.com.br)** | CRM SaaS multi-tenant com atendimento omnichannel (WhatsApp, Instagram, Facebook), automação e IA | TypeScript · React · Node.js · PostgreSQL · Redis |
+| **[Axios CRM](https://axioscrm.com.br)** | CRM SaaS multi-tenant com atendimento omnichannel (WhatsApp, Instagram, Facebook), automação e IA | TypeScript · React · Node.js · PostgreSQL · Redis |
 | **Dominix ERP** | ERP multi-loja com PDV, estoque, financeiro e área administrativa para redes de lojas | React · Node.js · PostgreSQL · Docker |
-| **[JudBR / Rito](https://judbr.com.br)** | LegalTech para escritórios de advocacia: processos, prazos, publicações (DJEN/DataJud) e alertas no WhatsApp | Node.js · React/Vite · PostgreSQL (RLS) · React Native/Expo |
+| **[JudBR ](https://judbr.com.br)** | LegalTech para escritórios de advocacia: processos, prazos, publicações (DJEN/DataJud) e alertas no WhatsApp | Node.js · React/Vite · PostgreSQL (RLS) · React Native/Expo |
 | **Amazon Reuse** | Plataforma ESG multi-empresa de gestão ambiental e de resíduos, entregue a cliente | TypeScript · React · PostgreSQL |
 | **[MarkSoft Tecnologia](https://marksoft.com.br)** | Minha software house: produtos próprios e sistemas sob medida para empresas | SaaS · Web · Mobile · Integrações |
 
